@@ -1,9 +1,9 @@
 /* ═══════════════════════════════════════════════════════════
    NH PIPELINE DATA · single source for index.html + market-intelligence.html
-   Last updated: Nov 18, 2026 (v14: public-safe notes; listing facts and own analysis only)
+   Last updated: Dec 3, 2026 (v16: 12/3 MLS screen of the Strand Farm Watch search)
    To update: edit this file only, then bump DATA_VERSION by 1.
    ═══════════════════════════════════════════════════════════ */
-window.NH_DATA_VERSION = 14;
+window.NH_DATA_VERSION = 16;
 window.NH_PIPELINE = [
 
       /* ═══════════════════ FARM — SFR / STR PLAYS ═══════════════════ */
@@ -26,13 +26,13 @@ window.NH_PIPELINE = [
         price: '$1,495,000',
         specs: '3bd / 2ba · 1,055 sqft · 2,448 sqft lot · Single-story · Silver Strand',
         ppsf: '$1,417',
-        status: 'watch',
+        status: 'passed',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active 11/3/26 · MLS V1-39389 (Ann Howarth, RE/MAX Gold Coast). Rooftop deck with peekaboo ocean views, about a one-minute walk to the sand. Marketed as currently operating as a short-term rental.'
+        notes: 'Active 11/3/26 · MLS V1-39389 (Ann Howarth, RE/MAX Gold Coast). Rooftop deck with peekaboo ocean views, about a one-minute walk to the sand. Marketed as currently operating as a short-term rental. Passed Nov 2026: not close to penciling at list price.'
       },
       {
         address: '261 Hollywood Blvd, Oxnard CA 93035',
@@ -52,39 +52,39 @@ window.NH_PIPELINE = [
         price: '$1,540,000',
         specs: '4bd / 2.5ba · 2,282 sqft · 2,450 sqft lot · Built 1986 · 3-story · Silver Strand',
         ppsf: '$675',
-        status: 'active',
+        status: 'off-market',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active 11/3/26 · MLS V1-39017 (Michele Losey, RE/MAX Gold Coast). Relist: was MLS 226002110 (Shane Homes) in May 2026 at $1,650,000, cut to $1,570,000; now $1,540,000. Harbor and ocean views. Not yet underwritten.'
+        notes: 'Active 11/3/26 · MLS V1-39017 (Michele Losey, RE/MAX Gold Coast). Relist: was MLS 226002110 (Shane Homes) in May 2026 at $1,650,000, cut to $1,570,000; now $1,540,000. Harbor and ocean views. Not yet underwritten. On Hold in MLS as of 12/2/26 at $1,540,000 (temporarily off market).'
       },
       {
         address: '129 Van Nuys Ave, Oxnard CA 93035',
         price: '$1,290,000',
         specs: '4bd / 3ba · 2,068 sqft · Built 1979 · 2-car garage · Silver Strand',
         ppsf: '$624',
-        status: 'watch',
+        status: 'auc',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active 11/3/26 · MLS 226004379 (Nikki O\'Connell, The ONE Luxury Properties). Custom 1979 build half a block from the sand: wood-beam ceilings, three fireplaces, built-ins. Listed at $1,425,000; $1,290,000 as of 11/3. Lowest $/sqft of the new group. Not yet underwritten.'
+        notes: 'Active 11/3/26 · MLS 226004379 (Nikki O\'Connell, The ONE Luxury Properties). Custom 1979 build half a block from the sand: wood-beam ceilings, three fireplaces, built-ins. Listed at $1,425,000; $1,290,000 as of 11/3. Lowest $/sqft of the new group. Not yet underwritten. Active Under Contract as of 12/3/26 at $1,290,000. Tracked as a reference comp until it closes.'
       },
       {
         address: '256 Melrose Dr, Oxnard CA 93035',
         price: '$1,399,000',
         specs: '3bd / 2.5ba · 1,347 sqft · 2,880 sqft lot (oversized) · Built 1960 · Hollywood by the Sea',
         ppsf: '$1,039',
-        status: 'active',
+        status: 'watch',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active 11/3/26 · MLS V1-39062 (Ann Howarth, RE/MAX Gold Coast). Previously listed at $1,499,000 in May 2025; sold $970,000 in 6/2021. Same street as 360 Melrose.'
+        notes: 'Active 11/3/26 · MLS V1-39062 (Ann Howarth, RE/MAX Gold Coast). Previously listed at $1,499,000 in May 2025; sold $970,000 in 6/2021. Same street as 360 Melrose. Still active at $1,399,000 on 12/3/26 (relisted 10/2/26). Shortlisted 12/3/26 for a full underwrite.'
       },
       {
         address: '1505 Ocean Dr, Oxnard CA 93035',
@@ -117,13 +117,13 @@ window.NH_PIPELINE = [
         price: '$675,000',
         specs: '2bd / 1ba · 807 sqft · Silver Strand',
         ppsf: '$836',
-        status: 'active',
+        status: 'passed',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active 11/3/26 · MLS V1-38086. Not yet underwritten.'
+        notes: 'Active 11/3/26 · MLS V1-38086. Not yet underwritten. Screened 12/3/26: marketed as land/redevelopment (remarks invite demolish and rebuild), not a rental play. Sold $946,000 4/2024; listed $750,000 8/2026, now $675,000.'
       },
 
       {
@@ -150,20 +150,33 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active 11/3/26 at $1,239,000, reduced from $1,325,000 (originally $1,399,000). Watch list: doesn\'t pencil as a DSCR deal at this price; revisit after a meaningful price drop.'
+        notes: 'Active 11/3/26 at $1,239,000, reduced from $1,325,000 (originally $1,399,000). Watch list: doesn\'t pencil as a DSCR deal at this price; revisit after a meaningful price drop. Screened 12/3/26: 3bd/3ba, 2,424 sqft, no HOA, fee land. Lower-level suite with separate entrance and kitchenette per listing; confirm permit status before a full underwrite. Five price cuts since 6/2026 ($1,399,000 to $1,239,000); sold $1,325,000 3/2022. Shortlisted.'
+      },
+      {
+        address: '345 Melrose Dr, Oxnard CA 93035',
+        price: '$980,000',
+        specs: '2bd / 1ba · 860 sqft · Furnished per listing · No HOA · Hollywood by the Sea',
+        ppsf: '$1,140',
+        status: 'watch',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Back on market 11/27/26 · MLS V1-38349 (Tracy Greenfield, RE/MAX Gold Coast). Listed at $1,006,000 in 7/2025, two expirations, now $980,000; sold $940,000 4/2022. Screened 12/3/26: does not pencil as a long-term rental at list price; screening in progress.'
       },
       {
         address: '360 Melrose Dr, Oxnard CA 93035',
         price: '$979,000',
         specs: '3bd / 2ba · 1,498 sqft · 1,751 sqft lot · Hollywood By The Sea · 1-car garage · No HOA',
         ppsf: '$654',
-        status: 'active',
+        status: 'watch',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active · MLS V1-39563. Back on market 11/1/26 at $979,000, $70K below its July price. 2025 roof and updated finishes per listing. Downstairs bed/bath/den with private entrance (confirm permitted). Nearby comp: 253 Melrose closed $1,420,000 on 7/30/26 (4bd/3ba). Run every financing scenario on the Scenario Board.'
+        notes: 'Active · MLS V1-39563. Back on market 11/1/26 at $979,000, $70K below its July price. 2025 roof and updated finishes per listing. Downstairs bed/bath/den with private entrance (confirm permitted). Nearby comp: 253 Melrose closed $1,420,000 on 7/30/26 (4bd/3ba). Underwritten Nov 2026: does not pencil as a DSCR rental at $979,000. Watch list: revisit below $800,000, or for a buyer bringing heavy equity or cash.'
       },
       {
         address: '148 Los Angeles Ave, Oxnard CA 93035',
@@ -222,13 +235,13 @@ window.NH_PIPELINE = [
         price: '$1,030,000',
         specs: '2bd / 1ba · 798 sqft · 1,742 sqft lot · Bungalows at Beach House',
         ppsf: '$1,291',
-        status: 'watch',
+        status: 'passed',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active at $1,030,000 as of 11/3/26. Relist: previously sold for $969K under an earlier MLS number. Small footprint; more of a lifestyle buy than a yield play.'
+        notes: 'Active at $1,030,000 as of 11/3/26. Relist: previously sold for $969K under an earlier MLS number. Small footprint; more of a lifestyle buy than a yield play. Screened 12/3/26: 2bd/1ba, 798 sqft; does not pencil as a DSCR rental at $1,030,000. Sold $969,000 7/2025.'
       },
       {
         address: '141 Pasadena Ave, Oxnard CA 93035',
@@ -310,16 +323,16 @@ window.NH_PIPELINE = [
       },
       {
         address: '3009 Ocean Drive, Oxnard CA 93035',
-        price: '$3,150,000',
-        specs: '3bd / 2ba · Hollywood Beach',
-        ppsf: '—',
-        status: 'active',
+        price: '$2,643,300',
+        specs: '3bd / 2ba · 2,468 sqft · Oceanfront · Elevator · Hollywood Beach',
+        ppsf: '$1,071',
+        status: 'closed',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Hollywood Beach oceanfront corridor.'
+        notes: 'Hollywood Beach oceanfront corridor. Closed at $2,643,300 ($506,700, about 16%, under the $3,150,000 list price); close date to confirm. Oceanfront, elevator; listing places it in the City of Oxnard. Upper-end comp for the Ocean Drive corridor.'
       },
       {
         address: '3300 Ocean Drive, Oxnard CA 93035',
@@ -336,20 +349,20 @@ window.NH_PIPELINE = [
       },
       {
         address: '3349 Ocean Drive, Oxnard CA 93035',
-        price: '$4,099,000',
-        specs: '4bd / 6ba · Hollywood Beach',
-        ppsf: '—',
-        status: 'active',
+        price: '$3,800,000',
+        specs: '4bd / 6ba · 3,833 sqft · Oceanfront · Elevator · Hollywood Beach',
+        ppsf: '$991',
+        status: 'closed',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Hollywood Beach oceanfront corridor.'
+        notes: 'Hollywood Beach oceanfront corridor. Closed at $3,800,000 ($299,000 under the $4,099,000 list price); close date to confirm. MLS V1-36722 (Ann Howarth, RE/MAX Gold Coast).'
       },
       {
         address: '3405 Ocean Drive, Oxnard CA 93035',
-        price: '$4,150,000',
+        price: '$3,995,000',
         specs: '3bd / 3ba · Hollywood Beach corridor',
         ppsf: '—',
         status: 'active',
@@ -358,33 +371,33 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Ocean Drive corridor.'
+        notes: 'Ocean Drive corridor. $3,995,000 as of 12/3/26 (was $4,150,000).'
       },
       {
         address: '3416 Ocean Drive, Oxnard CA 93035',
-        price: '$1,800,000',
-        specs: '2bd / 2ba · Hollywood Beach',
-        ppsf: '—',
-        status: 'active',
+        price: '$1,725,000',
+        specs: '2bd / 2ba · 1,400 sqft · Hollywood Beach',
+        ppsf: '$1,232',
+        status: 'closed',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Hollywood Beach oceanfront corridor. Lowest price of the Ocean Drive group.'
+        notes: 'Hollywood Beach oceanfront corridor. Lowest price of the Ocean Drive group. Closed 11/13/26 at $1,725,000. Listed $1,899,000 5/2/26, cut to $1,800,000 7/22/26; sold about 9% under original list. MLS V1-36146.'
       },
       {
         address: '3541 Ocean Drive, Oxnard CA 93035',
         price: '$3,499,000',
-        specs: '5bd / 4ba · Hollywood Beach',
-        ppsf: '—',
-        status: 'active',
+        specs: '5bd / 4ba · 2,379 sqft · Hollywood Beach',
+        ppsf: '$1,471',
+        status: 'withdrawn',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Hollywood Beach oceanfront corridor.'
+        notes: 'Hollywood Beach oceanfront corridor. Withdrawn 11/20/26 at $3,499,000 (listed 7/3/26). Prior listing expired 11/1/25 at $3,995,000. MLS V1-37335 (Ann Howarth, RE/MAX Gold Coast). Watch for a relist.'
       },
       {
         address: '3612 Ocean Drive, Oxnard CA 93035',
@@ -401,42 +414,42 @@ window.NH_PIPELINE = [
       },
       {
         address: '3629 Ocean Drive, Oxnard CA 93035',
-        price: '$4,295,000',
-        specs: '4bd / 3ba · Hollywood Beach',
-        ppsf: '—',
-        status: 'active',
+        price: '$4,100,000',
+        specs: '4bd / 3ba · 3,278 sqft · Hollywood Beach',
+        ppsf: '$1,251',
+        status: 'closed',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Hollywood Beach oceanfront corridor.'
+        notes: 'Hollywood Beach oceanfront corridor. Closed 11/2/26 at $4,100,000 ($195,000, about 4.5%, under the $4,295,000 list price). MLS V1-37944.'
       },
       {
         address: '3908 Ocean Drive, Oxnard CA 93035',
         price: '$1,995,000',
-        specs: '4bd / 2ba · Hollywood Beach',
-        ppsf: '—',
-        status: 'active',
+        specs: '4bd / 2ba · 1,684 sqft · Hollywood Beach',
+        ppsf: '$1,185',
+        status: 'off-market',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Hollywood Beach oceanfront corridor.'
+        notes: 'Hollywood Beach oceanfront corridor. Sale listing expired 12/1/26 at $1,995,000. Now offered for lease: MLS V1-39236 at $5,750/mo (cut from $5,950), Pending as of 12/3/26. Long-term rent comp: a $1,995,000 price would need roughly $11,900/mo to reach DSCR 1.00.'
       },
       {
         address: '3715 Sunset Lane, Oxnard CA 93035',
-        price: '$1,565,000',
-        specs: '3bd / 3ba · 2,450 sqft · Hollywood Beach',
-        ppsf: '$639',
-        status: 'active',
+        price: '$1,455,000',
+        specs: '3bd / 3ba · 1,850 sqft · Legal ADU per listing · Hollywood Beach',
+        ppsf: '$786',
+        status: 'closed',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Hollywood Beach.'
+        notes: 'Hollywood Beach. Closed at $1,455,000 ($110,000 under the $1,565,000 list price); close date to confirm. 3bd/3ba, 1,850 sqft (about $786/sqft), marketed with a legal ADU. Comp for the Hollywood Beach ADU plays.'
       },
       {
         address: '253 Melrose Dr, Oxnard CA 93035',
