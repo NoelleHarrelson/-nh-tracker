@@ -1,9 +1,9 @@
 /* ═══════════════════════════════════════════════════════════
    NH PIPELINE DATA · single source for index.html + market-intelligence.html
-   Last updated: Dec 3, 2026 (v16: 12/3 MLS screen of the Strand Farm Watch search)
+   Last updated: Dec 8, 2026 (v18: 12/8 MLS pull of Strand Farm Watch + Sold & Off; single-family only)
    To update: edit this file only, then bump DATA_VERSION by 1.
    ═══════════════════════════════════════════════════════════ */
-window.NH_DATA_VERSION = 16;
+window.NH_DATA_VERSION = 18;
 window.NH_PIPELINE = [
 
       /* ═══════════════════ FARM — SFR / STR PLAYS ═══════════════════ */
@@ -65,13 +65,13 @@ window.NH_PIPELINE = [
         price: '$1,290,000',
         specs: '4bd / 3ba · 2,068 sqft · Built 1979 · 2-car garage · Silver Strand',
         ppsf: '$624',
-        status: 'auc',
+        status: 'watch',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active 11/3/26 · MLS 226004379 (Nikki O\'Connell, The ONE Luxury Properties). Custom 1979 build half a block from the sand: wood-beam ceilings, three fireplaces, built-ins. Listed at $1,425,000; $1,290,000 as of 11/3. Lowest $/sqft of the new group. Not yet underwritten. Active Under Contract as of 12/3/26 at $1,290,000. Tracked as a reference comp until it closes.'
+        notes: 'Active 11/3/26 · MLS 226004379 (Nikki O\'Connell, The ONE Luxury Properties). Custom 1979 build half a block from the sand: wood-beam ceilings, three fireplaces, built-ins. Listed at $1,425,000; $1,290,000 as of 11/3. Lowest $/sqft of the new group. Not yet underwritten. Back on market 12/4/26 at $1,290,000 after an escrow fell out. Listing notes original finishes and needed repairs to the wood balconies and rooftop stairs; downstairs bedroom/den marketed for possible ADU use. Open house Sat 12/5, 11am-2pm.'
       },
       {
         address: '256 Melrose Dr, Oxnard CA 93035',
@@ -125,7 +125,123 @@ window.NH_PIPELINE = [
         str: '',
         notes: 'Active 11/3/26 · MLS V1-38086. Not yet underwritten. Screened 12/3/26: marketed as land/redevelopment (remarks invite demolish and rebuild), not a rental play. Sold $946,000 4/2024; listed $750,000 8/2026, now $675,000.'
       },
-
+      {
+        address: '3951 Ocean Drive, Oxnard CA 93035',
+        price: '$2,499,000',
+        specs: '2bd / 2ba · 1,461 sqft · 1,500 sqft lot · Built 1982 · Hollywood Beach',
+        ppsf: '$1,710',
+        status: 'active',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'New listing 12/3/26 · MLS V1-40028. Not yet underwritten.'
+      },
+      {
+        address: '3601 Ocean Drive, Oxnard CA 93035',
+        price: '$4,295,000',
+        specs: '3bd / 3ba · 3,470 sqft · 2,613 sqft lot · Built 2002 · Hollywood Beach',
+        ppsf: '$1,238',
+        status: 'active',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Hollywood Beach oceanfront corridor. Listed 11/26/26 · MLS V1-39949. Not yet underwritten.'
+      },
+      {
+        address: '3616 Ocean Drive, Oxnard CA 93035',
+        price: '$3,095,000',
+        specs: '5bd / 5ba · 3,562 sqft · 2,625 sqft lot · Built 2008 · Hollywood Beach',
+        ppsf: '$869',
+        status: 'active',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Hollywood Beach oceanfront corridor. Listed 11/11/26 · MLS V1-39753. Not yet underwritten.'
+      },
+      {
+        address: '4181 Ocean Drive, Oxnard CA 93035',
+        price: '$4,895,000',
+        specs: '5bd / 4ba · 2,937 sqft · 2,625 sqft lot · Built 1986',
+        ppsf: '$1,667',
+        status: 'active',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Ocean Drive corridor. Listed 11/6/26 · MLS V1-39672. Not yet underwritten.'
+      },
+      {
+        address: '4015 Ocean Drive, Oxnard CA 93035',
+        price: '$4,995,000',
+        specs: '4bd / 5ba · 3,487 sqft · 2,625 sqft lot · Built 2006 · Hollywood Beach',
+        ppsf: '$1,432',
+        status: 'active',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Hollywood Beach oceanfront corridor. Listed 9/21/26 · MLS V1-38843. Not yet underwritten.'
+      },
+      {
+        address: '3933 Ocean Drive, Oxnard CA 93035',
+        price: '$3,799,999',
+        specs: '4bd / 4ba · 3,458 sqft · 2,787 sqft lot · Built 1992 · Hollywood Beach',
+        ppsf: '$1,099',
+        status: 'active',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Hollywood Beach oceanfront corridor. Listed 8/29/26 at $3,899,999 · MLS V1-38473. Not yet underwritten.'
+      },
+      {
+        address: '3949 Ocean Drive, Oxnard CA 93035',
+        price: '$2,799,000',
+        specs: '3bd / 2ba · 1,437 sqft · 2,000 sqft lot · Built 1980 · Hollywood Beach',
+        ppsf: '$1,948',
+        status: 'active',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Hollywood Beach oceanfront corridor. Listed 9/10/26 at $2,999,000 · MLS V1-38667. Not yet underwritten.'
+      },
+      {
+        address: '3237 Playa Ct, Oxnard CA 93035',
+        price: '$2,249,000',
+        specs: '4bd / 3ba · 1,953 sqft · 2,178 sqft lot · Built 1988',
+        ppsf: '$1,152',
+        status: 'active',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Listed 9/10/26 at $2,295,000 · MLS 226004334. Not yet underwritten.'
+      },
+      {
+        address: '4029 Sunset Lane, Oxnard CA 93035',
+        price: '$2,200,000',
+        specs: '4bd / 3ba · 2,780 sqft · 2,178 sqft lot · Built 2003',
+        ppsf: '$791',
+        status: 'active',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Listed 10/6/26 at $2,499,000 · MLS V1-39131. Not yet underwritten.'
+      },
       {
         address: '5040 Island View St, Oxnard CA 93035',
         price: '$1,799,000',
@@ -180,16 +296,68 @@ window.NH_PIPELINE = [
       },
       {
         address: '148 Los Angeles Ave, Oxnard CA 93035',
-        price: '$1,295,000',
+        price: '$1,217,500',
         specs: '4bd / 2ba · 1,830 sqft · Silver Strand · No HOA',
-        ppsf: '$708',
+        ppsf: '$665',
+        status: 'closed',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Closed comp: sold 8/28/26 at $1,217,500 ($77,500, about 6%, under the $1,295,000 list price). MLS V1-36249. Price cuts from $1,385,000 to $1,335,000 (6/6/26) to $1,295,000 (7/23/26).'
+      },
+      {
+        address: '329 Laurel Ct, Oxnard CA 93035',
+        price: '$1,399,000',
+        specs: '4bd / 4ba · 2,172 sqft · 2,520 sqft lot · Built 1988 · Hollywood by the Sea',
+        ppsf: '$644',
         status: 'auc',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Under contract as of 7/29/26 after a $40K price reduction (from $1,385,000). Tracked as a reference comp until it closes.'
+        notes: 'Listed 11/6/26 · MLS V1-39661. Active Under Contract as of 11/19/26 at $1,399,000. Tracked as a reference comp until it closes.'
+      },
+      {
+        address: '109 Los Robles St, Oxnard CA 93035',
+        price: '$1,499,000',
+        specs: '2bd / 2ba · 1,296 sqft · 1,750 sqft lot · Built 1979 · Hollywood Beach',
+        ppsf: '$1,157',
+        status: 'auc',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Listed 11/18/26 · MLS V1-39854. Pending as of 12/3/26 at $1,499,000 (in contract 11/24). Tracked as a reference comp until it closes.'
+      },
+      {
+        address: '132 Santa Rosa Ave, Oxnard CA 93035',
+        price: '$1,450,000',
+        specs: '3bd / 2ba · 1,344 sqft · 2,450 sqft lot · Built 1940 · Silver Strand',
+        ppsf: '$1,079',
+        status: 'auc',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Listed 10/25/26 · MLS V1-39440. Pending as of 11/20/26 at $1,450,000 (in contract 10/26). Tracked as a reference comp until it closes.'
+      },
+      {
+        address: '133 Eagle Rock Ave, Oxnard CA 93035',
+        price: '$625,000',
+        specs: '1bd / 1ba · 522 sqft · 2,450 sqft lot · Built 1927',
+        ppsf: '$1,197',
+        status: 'auc',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Listed 9/30/26 · MLS V1-39000. Pending as of 11/5/26 at $625,000 (in contract 10/23). Small 1927 cottage on a full lot. Tracked as a reference comp until it closes.'
       },
       {
         address: '2301 Chico Court, Oxnard CA 93035',
@@ -241,20 +409,20 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active at $1,030,000 as of 11/3/26. Relist: previously sold for $969K under an earlier MLS number. Small footprint; more of a lifestyle buy than a yield play. Screened 12/3/26: 2bd/1ba, 798 sqft; does not pencil as a DSCR rental at $1,030,000. Sold $969,000 7/2025.'
+        notes: 'Active at $1,030,000 as of 11/3/26. Relist: previously sold for $969K under an earlier MLS number. Small footprint; more of a lifestyle buy than a yield play. Screened 12/3/26: 2bd/1ba, 798 sqft; does not pencil as a DSCR rental at $1,030,000. Sold $969,000 7/2025. MLS SR-26151925; still active 12/8/26.'
       },
       {
         address: '141 Pasadena Ave, Oxnard CA 93035',
-        price: '$1,550,000',
-        specs: '3bd / 2ba · 1,600 sqft · 2,448 sqft lot',
-        ppsf: '$969',
-        status: 'off-market',
+        price: '$1,300,000',
+        specs: '3bd / 2ba · 1,600 sqft · 2,450 sqft lot · Built 1978',
+        ppsf: '$813',
+        status: 'closed',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Not in the active Strand search as of 11/3/26; status to be confirmed.'
+        notes: 'Closed comp: sold 12/7/26 at $1,300,000 ($50,000, about 3.7%, under the $1,350,000 list price) with $10,777 in seller concessions. MLS V1-39190; listed 10/9/26, 16 days on market. Earlier tracked at $1,550,000.'
       },
       {
         address: '261 Highland Dr, Oxnard CA 93035',
@@ -267,7 +435,7 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active at $1,188,000 as of 11/3/26 (was $1,299,000). Listed 5/1/26.'
+        notes: 'Active at $1,188,000 as of 11/3/26 (was $1,299,000). Listed 5/1/26. MLS 00-26828665; still active 12/8/26.'
       },
       {
         address: '141 Glendale Ave, Oxnard CA 93035',
@@ -298,7 +466,7 @@ window.NH_PIPELINE = [
       {
         address: '105 Malibu Ave, Oxnard CA 93035',
         price: '$2,995,000',
-        specs: '4bd / 4ba · 2,789 sqft · Silver Strand',
+        specs: '4bd / 4ba · 2,789 sqft · 2,450 sqft lot · Built 1989 · Silver Strand',
         ppsf: '$1,074',
         status: 'active',
         category: 'farm',
@@ -306,7 +474,7 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active at $2,995,000 as of 11/3/26.'
+        notes: 'MLS V1-34475. Listed 2/4/26; still $2,995,000 as of 12/8/26 (300 days on market).'
       },
       {
         address: '126 Malibu Ave, Oxnard CA 93035',
@@ -337,15 +505,15 @@ window.NH_PIPELINE = [
       {
         address: '3300 Ocean Drive, Oxnard CA 93035',
         price: '$3,259,000',
-        specs: '3bd / 4ba · Hollywood Beach',
-        ppsf: '—',
+        specs: '3bd / 4ba · 3,900 sqft · 2,712 sqft lot · Built 2007 · Hollywood Beach',
+        ppsf: '$836',
         status: 'active',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Hollywood Beach oceanfront corridor.'
+        notes: 'Hollywood Beach oceanfront corridor. MLS V1-30931. Listed 7/3/25 at $3,495,000; $3,259,000 as of 12/8/26 (523 days on market).'
       },
       {
         address: '3349 Ocean Drive, Oxnard CA 93035',
@@ -363,15 +531,15 @@ window.NH_PIPELINE = [
       {
         address: '3405 Ocean Drive, Oxnard CA 93035',
         price: '$3,995,000',
-        specs: '3bd / 3ba · Hollywood Beach corridor',
-        ppsf: '—',
+        specs: '3bd / 3ba · 3,539 sqft · 2,613 sqft lot · Built 1991 · Hollywood Beach corridor',
+        ppsf: '$1,129',
         status: 'active',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Ocean Drive corridor. $3,995,000 as of 12/3/26 (was $4,150,000).'
+        notes: 'Ocean Drive corridor. MLS V1-32567. Listed 9/26/25 at $4,750,000; $3,995,000 as of 12/8/26 (438 days on market).'
       },
       {
         address: '3416 Ocean Drive, Oxnard CA 93035',
@@ -402,15 +570,15 @@ window.NH_PIPELINE = [
       {
         address: '3612 Ocean Drive, Oxnard CA 93035',
         price: '$2,795,000',
-        specs: '4bd / 3ba · Hollywood Beach',
-        ppsf: '—',
+        specs: '4bd / 3ba · 3,100 sqft · 2,613 sqft lot · Built 1987 · Hollywood Beach',
+        ppsf: '$902',
         status: 'active',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Hollywood Beach oceanfront corridor.'
+        notes: 'Hollywood Beach oceanfront corridor. MLS V1-35401. Listed 3/25/26 at $2,899,000; $2,795,000 as of 12/8/26 (256 days on market).'
       },
       {
         address: '3629 Ocean Drive, Oxnard CA 93035',
@@ -436,7 +604,7 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Hollywood Beach oceanfront corridor. Sale listing expired 12/1/26 at $1,995,000. Now offered for lease: MLS V1-39236 at $5,750/mo (cut from $5,950), Pending as of 12/3/26. Long-term rent comp: a $1,995,000 price would need roughly $11,900/mo to reach DSCR 1.00.'
+        notes: 'Hollywood Beach oceanfront corridor. Sale listing expired 11/30/26 at $1,995,000. Now offered for lease: MLS V1-39236 at $5,750/mo (cut from $5,950), Pending as of 12/3/26. Long-term rent comp: a $1,995,000 price would need roughly $11,900/mo to reach DSCR 1.00.'
       },
       {
         address: '3715 Sunset Lane, Oxnard CA 93035',
@@ -449,7 +617,7 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Hollywood Beach. Closed at $1,455,000 ($110,000 under the $1,565,000 list price); close date to confirm. 3bd/3ba, 1,850 sqft (about $786/sqft), marketed with a legal ADU. Comp for the Hollywood Beach ADU plays.'
+        notes: 'Hollywood Beach. Closed at $1,455,000 ($110,000 under the $1,565,000 list price); closed 11/12/26. 3bd/3ba, 1,850 sqft (about $786/sqft), marketed with a legal ADU. Comp for the Hollywood Beach ADU plays. MLS V1-35499; listed 3/31/26 at $1,565,000, cut to $1,489,000.'
       },
       {
         address: '253 Melrose Dr, Oxnard CA 93035',
@@ -528,6 +696,45 @@ window.NH_PIPELINE = [
         yield: '—',
         str: '',
         notes: 'Closed comp: sold 6/2/26. Reference for the Hollywood by the Sea submarket.'
+      },
+      {
+        address: '328 Santa Monica Dr, Oxnard CA 93035',
+        price: '$1,022,500',
+        specs: '2bd / 2ba · 1,069 sqft · 2,450 sqft lot · Built 1956 · Hollywood by the Sea',
+        ppsf: '$957',
+        status: 'closed',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Closed comp: sold 11/27/26 at $1,022,500, $47,600 over the $974,900 list price, with $43,562.50 in seller concessions. MLS V1-39313; 19 days on market.'
+      },
+      {
+        address: '286 Melrose Dr, Oxnard CA 93035',
+        price: '$839,000',
+        specs: '2bd / 2ba · 1,025 sqft · 1,742 sqft lot · Built 1976',
+        ppsf: '$819',
+        status: 'closed',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Closed comp: sold 11/25/26 at its $839,000 list price. MLS V1-39203; 14 days on market. Melrose corridor reference.'
+      },
+      {
+        address: '116 San Nicholas Ave, Oxnard CA 93035',
+        price: '$1,100,000',
+        specs: '2bd / 1ba · 798 sqft · 2,178 sqft lot · Built 1955',
+        ppsf: '$1,378',
+        status: 'closed',
+        category: 'farm',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'Closed comp: sold 11/10/26 at $1,100,000 ($150,000, 12%, under the $1,250,000 list price). MLS V1-38210; 28 days on market.'
       },
 
       /* ═══════════════════ MULTIFAMILY / YIELD PLAYS ═══════════════════ */
@@ -609,5 +816,18 @@ window.NH_PIPELINE = [
         yield: '1.7% cap (pure income) — fails',
         str: '',
         notes: 'Duplex on two separate lots (2bd/1ba + 1bd/1ba). Fails as a pure income play at $1,195,000; works best as a house hack (live in one unit, rent the other), with future ADU or rebuild potential.'
+      },
+      {
+        address: '2924 Lakeshore Ct, Oxnard CA 93035',
+        price: '$2,150,000',
+        specs: 'Duplex · 5bd / 5ba total · 2,390 sqft · 2,718 sqft lot · Built 1961',
+        ppsf: '$900',
+        status: 'active',
+        category: 'yield',
+        airdna: '',
+        rabbu: '',
+        yield: '—',
+        str: '',
+        notes: 'New listing 12/7/26 · MLS 226005528. Next door to 2916 Lakeshore Ct. Not yet underwritten.'
       }
     ];

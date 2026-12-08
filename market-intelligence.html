@@ -957,7 +957,7 @@ section[id] { scroll-margin-top: 64px; }
     </div>
     <div class="sb-stats">
       <div class="sb-stat"><div class="k">Homes on the board</div><div class="v" id="sb-count">—</div></div>
-      <div class="sb-stat"><div class="k">Median list price</div><div class="v" id="sb-median">—</div></div>
+      <div class="sb-stat"><div class="k">Median list price<br>(excl. Ocean Drive)</div><div class="v" id="sb-median">—</div></div>
       <div class="sb-stat"><div class="k">STR revenue needed /yr</div><div class="v o" id="sb-need">—</div></div>
       <div class="sb-stat"><div class="k">Scenarios per home</div><div class="v">12</div></div>
     </div>
@@ -1094,7 +1094,7 @@ section[id] { scroll-margin-top: 64px; }
       <h3>What a Strand Short-Term Rental Has to Earn</h3>
       <div class="proforma-numbers">
         <div class="pf-item">
-          <span class="pf-label">Median list price<br>(for-sale farm homes)</span>
+          <span class="pf-label">Median list price<br>(for-sale farm homes, excl. Ocean Drive)</span>
           <span class="pf-value" id="pf-median">—</span>
         </div>
         <div class="pf-item" style="align-self:center;">
@@ -1105,7 +1105,7 @@ section[id] { scroll-margin-top: 64px; }
           <span class="pf-value gold" id="pf-need">—</span>
         </div>
       </div>
-      <p class="proforma-footnote">8.875% illustrative DSCR rate · 1.19% tax · insurance est. 0.22% of price · lenders count ~80% of projected STR revenue</p>
+      <p class="proforma-footnote">8.875% illustrative DSCR rate · 1.19% tax · insurance est. 0.22% of price · lenders count ~80% of projected STR revenue · median excludes Ocean Drive oceanfront listings, which sit well above the typical farm home</p>
       <a class="sb-btn" href="scenario-board.html">Run every home on the Scenario Board →</a>
     </div>
   </section>
@@ -1295,15 +1295,18 @@ section[id] { scroll-margin-top: 64px; }
 
 (function sbStats(){
   const KEEP=['active','watch','auc','underwritten'];
-  const prices=(window.NH_PIPELINE||[]).filter(p=>p.category==='farm'&&KEEP.includes(p.status))
-    .map(p=>parseInt(String(p.price).replace(/[^0-9]/g,''),10)).filter(n=>n>0).sort((a,b)=>a-b);
+  const farm=(window.NH_PIPELINE||[]).filter(p=>p.category==='farm'&&KEEP.includes(p.status));
+  const toN=p=>parseInt(String(p.price).replace(/[^0-9]/g,''),10);
+  // Median leaves out Ocean Drive (oceanfront corridor) so it reflects the typical farm home
+  const prices=farm.filter(p=>!/\bOcean (Dr|Drive)\b/i.test(p.address))
+    .map(toN).filter(n=>n>0).sort((a,b)=>a-b);
   if(!prices.length) return;
   const mid=prices.length%2?prices[(prices.length-1)/2]:(prices[prices.length/2-1]+prices[prices.length/2])/2;
   const piti=mid*0.75*0.08875/12+mid*0.0119/12+mid*0.0022/12;
   const need=piti*12/0.8;
   const m=v=>'$'+(v>=1e6?(v/1e6).toFixed(2)+'M':Math.round(v/1000)+'K');
   const set=(id,t)=>{const el=document.getElementById(id); if(el) el.textContent=t;};
-  set('sb-count',prices.length); set('sb-median',m(mid)); set('sb-need',m(need));
+  set('sb-count',farm.length); set('sb-median',m(mid)); set('sb-need',m(need));
   set('pf-median',m(mid)); set('pf-need',m(need));
   document.querySelectorAll('.tk-need').forEach(el=>el.textContent=m(need)+'/yr');
 })();
