@@ -1298,7 +1298,11 @@ section[id] { scroll-margin-top: 64px; }
   const farm=(window.NH_PIPELINE||[]).filter(p=>p.category==='farm'&&KEEP.includes(p.status));
   const toN=p=>parseInt(String(p.price).replace(/[^0-9]/g,''),10);
   // Median leaves out Ocean Drive (oceanfront corridor) so it reflects the typical farm home
-  const prices=farm.filter(p=>!/\bOcean (Dr|Drive)\b/i.test(p.address))
+  // Median uses only listings that are actually for sale in the MLS (active, watch, or passed-but-still-listed);
+  // pending/under-contract and off-market underwrites are left out so it matches the MLS pull
+  const MED_KEEP=['active','watch','passed'];
+  const prices=(window.NH_PIPELINE||[]).filter(p=>p.category==='farm'&&MED_KEEP.includes(p.status))
+    .filter(p=>!/\bOcean (Dr|Drive)\b/i.test(p.address))
     .map(toN).filter(n=>n>0).sort((a,b)=>a-b);
   if(!prices.length) return;
   const mid=prices.length%2?prices[(prices.length-1)/2]:(prices[prices.length/2-1]+prices[prices.length/2])/2;

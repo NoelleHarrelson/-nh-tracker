@@ -1,9 +1,9 @@
 /* ═══════════════════════════════════════════════════════════
    NH PIPELINE DATA · single source for index.html + market-intelligence.html
-   Last updated: Dec 15, 2026 (v19: 12/15 MLS pull of Strand Farm Watch + Sold & Off + Oxnard Income 2-4; single-family only in farm)
+   Last updated: Dec 15, 2026 (v20: 12/15 MLS pull of Strand Farm Watch + Sold & Off + Oxnard Income 2-4; single-family only in farm)
    To update: edit this file only, then bump DATA_VERSION by 1.
    ═══════════════════════════════════════════════════════════ */
-window.NH_DATA_VERSION = 19;
+window.NH_DATA_VERSION = 20;
 window.NH_PIPELINE = [
 
       /* ═══════════════════ FARM — SFR / STR PLAYS ═══════════════════ */
@@ -839,9 +839,9 @@ window.NH_PIPELINE = [
         category: 'yield',
         airdna: '',
         rabbu: '',
-        yield: '5.3% cap at comp rents · 0.87x DSCR (6.3% / 1.03x on seller pro forma)',
+        yield: '5.3% cap · 0.87x DSCR',
         str: '',
-        notes: 'MLS V1-39792 / V1-39793 (listed as both income and residential). Listed 11/13/26 at $899,000; $875,000 as of 12/15/26. Both units vacant; listing pro forma $3,300 + $3,100/mo (verify rent comps). Separately metered; across from Campus Park (under construction); rent control marked Yes. Quick screen 12/15/26 at 25% down / 7.25%: about 1.03x DSCR on pro forma; reaches 1.25x near $740,000. Rechecked 12/15/26 against 2026 closed duplexes: 2bd units at 637 N M St and 5340 S J St rented $2,750-$2,800, so about $5,600/mo total is the realistic figure. At $5,600: 5.3% cap, 0.87x DSCR, about -$590/mo; 1.0x near $775,000, 1.25x near $645,000. Price itself is in line with 2026 NW Oxnard duplex closings ($810,000-$906,750, GRM about 12-13.5x). Best fit: owner-occupant house hack, or investor setting rents from day one.'
+        notes: 'MLS V1-39792 / V1-39793 (listed as both income and residential). Listed 11/13/26 at $899,000; $875,000 as of 12/15/26. Both units vacant; listing pro forma $3,300 + $3,100/mo (verify rent comps). Separately metered; across from Campus Park (under construction); rent control marked Yes. Quick screen 12/15/26 at 25% down / 7.25%: 6.3% cap and about 1.03x DSCR on the seller pro forma; reaches 1.25x near $740,000. Rechecked 12/15/26 against 2026 closed duplexes: 2bd units at 637 N M St and 5340 S J St rented $2,750-$2,800, so about $5,600/mo total is the realistic figure. At $5,600: 5.3% cap, 0.87x DSCR, about -$590/mo; 1.0x near $775,000, 1.25x near $645,000. Price itself is in line with 2026 NW Oxnard duplex closings ($810,000-$906,750, GRM about 12-13.5x). Best fit: owner-occupant house hack, or investor setting rents from day one.'
       },
       {
         address: '411 Cuesta Del Mar Dr, Oxnard CA 93033',
@@ -852,8 +852,8 @@ window.NH_PIPELINE = [
         category: 'yield',
         airdna: '',
         rabbu: '',
-        yield: '3.3% cap on actual rents · 0.53x DSCR',
+        yield: '3.3% cap · 0.53x DSCR',
         str: '',
-        notes: 'MLS V1-40018. Listed 12/2/26 at $1,500,000; $1,495,000. Near Port Hueneme beach and harbor. Long-term tenants stay after close; actual rents $7,375/mo vs. $10,500/mo pro forma; rent control marked Yes, so the pro forma jump is not realistic. Quick screen 12/15/26 at 25% down / 7.25%: 0.53x DSCR on actuals (0.91x even on pro forma); reaches 1.25x near $755,000 on actual rents. Passed. Price itself is supported: near-twin 341 Cuesta Del Mar Dr (4,210 sqft, 7,405 sqft lot, 1964) closed $1,500,000 10/16/26 per RPR. Other 2026 93033 multifamily closings: 4511 Terrace Ave $1,300,000, 4811 Petit Dr $1,150,000, 4720 Cloyne St $1,050,000.'
+        notes: 'MLS V1-40018. Listed 12/2/26 at $1,500,000; $1,495,000. Near Port Hueneme beach and harbor. Long-term tenants stay after close; actual rents $7,375/mo vs. $10,500/mo pro forma; rent control marked Yes, so the pro forma jump is not realistic. Quick screen 12/15/26 at 25% down / 7.25%: 3.3% cap and 0.53x DSCR on actual rents (0.91x even on pro forma); reaches 1.25x near $755,000 on actual rents. Passed. Price itself is supported: near-twin 341 Cuesta Del Mar Dr (4,210 sqft, 7,405 sqft lot, 1964) closed $1,500,000 10/16/26 per RPR. Other 2026 93033 multifamily closings: 4511 Terrace Ave $1,300,000, 4811 Petit Dr $1,150,000, 4720 Cloyne St $1,050,000.'
       }
     ];
