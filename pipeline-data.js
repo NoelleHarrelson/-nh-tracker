@@ -1,9 +1,9 @@
 /* ═══════════════════════════════════════════════════════════
    NH PIPELINE DATA · single source for index.html + market-intelligence.html
-   Last updated: Dec 8, 2026 (v18: 12/8 MLS pull of Strand Farm Watch + Sold & Off; single-family only)
+   Last updated: Dec 15, 2026 (v19: 12/15 MLS pull of Strand Farm Watch + Sold & Off + Oxnard Income 2-4; single-family only in farm)
    To update: edit this file only, then bump DATA_VERSION by 1.
    ═══════════════════════════════════════════════════════════ */
-window.NH_DATA_VERSION = 18;
+window.NH_DATA_VERSION = 19;
 window.NH_PIPELINE = [
 
       /* ═══════════════════ FARM — SFR / STR PLAYS ═══════════════════ */
@@ -19,7 +19,7 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active 11/3/26 · MLS V1-39223. Ocean and harbor views, 1-car garage. Long listing history: sold $1,640,000 9/2021; relisted $2,100,000 3/2025, then $1,899,000 2/2026; now $1,699,000. Also advertised as a furnished 12-month rental at $6,000/mo. Not yet underwritten.'
+        notes: 'Active 11/3/26 · MLS V1-39223. Ocean and harbor views, 1-car garage. Long listing history: sold $1,640,000 9/2021; relisted $2,100,000 3/2025, then $1,899,000 2/2026; now $1,699,000. Also advertised as a furnished 12-month rental at $6,000/mo. Not yet underwritten. Still active 12/15/26 at $1,699,000 (60 days on market).'
       },
       {
         address: '128 Pasadena Ave, Oxnard CA 93035',
@@ -32,7 +32,7 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active 11/3/26 · MLS V1-39389 (Ann Howarth, RE/MAX Gold Coast). Rooftop deck with peekaboo ocean views, about a one-minute walk to the sand. Marketed as currently operating as a short-term rental. Passed Nov 2026: not close to penciling at list price.'
+        notes: 'Active 11/3/26 · MLS V1-39389 (Ann Howarth, RE/MAX Gold Coast). Rooftop deck with peekaboo ocean views, about a one-minute walk to the sand. Marketed as currently operating as a short-term rental. Passed Nov 2026: not close to penciling at list price. Comp: 141 Pasadena Ave (across the street) closed 12/7/26 at $1,300,000, about $813/sqft, vs. $1,417/sqft asking here.'
       },
       {
         address: '261 Hollywood Blvd, Oxnard CA 93035',
@@ -62,16 +62,16 @@ window.NH_PIPELINE = [
       },
       {
         address: '129 Van Nuys Ave, Oxnard CA 93035',
-        price: '$1,290,000',
+        price: '$1,270,000',
         specs: '4bd / 3ba · 2,068 sqft · Built 1979 · 2-car garage · Silver Strand',
-        ppsf: '$624',
+        ppsf: '$614',
         status: 'watch',
         category: 'farm',
         airdna: '',
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active 11/3/26 · MLS 226004379 (Nikki O\'Connell, The ONE Luxury Properties). Custom 1979 build half a block from the sand: wood-beam ceilings, three fireplaces, built-ins. Listed at $1,425,000; $1,290,000 as of 11/3. Lowest $/sqft of the new group. Not yet underwritten. Back on market 12/4/26 at $1,290,000 after an escrow fell out. Listing notes original finishes and needed repairs to the wood balconies and rooftop stairs; downstairs bedroom/den marketed for possible ADU use. Open house Sat 12/5, 11am-2pm.'
+        notes: 'Active 11/3/26 · MLS 226004379 (Nikki O\'Connell, The ONE Luxury Properties). Custom 1979 build half a block from the sand: wood-beam ceilings, three fireplaces, built-ins. Listed at $1,425,000; $1,290,000 as of 11/3. Lowest $/sqft of the new group. Not yet underwritten. Back on market 12/4/26 at $1,290,000 after an escrow fell out. Listing notes original finishes and needed repairs to the wood balconies and rooftop stairs; downstairs bedroom/den marketed for possible ADU use. Open house Sat 12/5, 11am-2pm. Reduced to $1,270,000 as of 12/15/26; seller now offering a 2/1 rate buydown option per listing.'
       },
       {
         address: '256 Melrose Dr, Oxnard CA 93035',
@@ -292,7 +292,7 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active · MLS V1-39563. Back on market 11/1/26 at $979,000, $70K below its July price. 2025 roof and updated finishes per listing. Downstairs bed/bath/den with private entrance (confirm permitted). Nearby comp: 253 Melrose closed $1,420,000 on 7/30/26 (4bd/3ba). Underwritten Nov 2026: does not pencil as a DSCR rental at $979,000. Watch list: revisit below $800,000, or for a buyer bringing heavy equity or cash.'
+        notes: 'Active · MLS V1-39563. Back on market 11/1/26 at $979,000, $70K below its July price. 2025 roof and updated finishes per listing. Downstairs bed/bath/den with private entrance (confirm permitted). Nearby comp: 253 Melrose closed $1,420,000 on 7/30/26 (4bd/3ba). Underwritten Nov 2026: does not pencil as a DSCR rental at $979,000. Watch list: revisit below $800,000, or for a buyer bringing heavy equity or cash. Still active 12/15/26 at $979,000 ($654/sqft), below recent farm SFR closings of about $786-$957/sqft (286 Melrose, 328 Santa Monica, 141 Pasadena, 3715 Sunset).'
       },
       {
         address: '148 Los Angeles Ave, Oxnard CA 93035',
@@ -318,7 +318,7 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Listed 11/6/26 · MLS V1-39661. Active Under Contract as of 11/19/26 at $1,399,000. Tracked as a reference comp until it closes.'
+        notes: 'Listed 11/6/26 · MLS V1-39661. Active Under Contract as of 11/19/26 at $1,399,000; Flexmls alert shows Pending 12/11/26. Not in the 12/15 Strand export; confirm status. Tracked as a reference comp until it closes.'
       },
       {
         address: '109 Los Robles St, Oxnard CA 93035',
@@ -331,7 +331,7 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Listed 11/18/26 · MLS V1-39854. Pending as of 12/3/26 at $1,499,000 (in contract 11/24). Tracked as a reference comp until it closes.'
+        notes: 'Listed 11/18/26 · MLS V1-39854. Pending as of 12/3/26 at $1,499,000 (in contract 11/24). Not in the 12/15 Strand or Sold & Off exports; confirm status. Tracked as a reference comp until it closes.'
       },
       {
         address: '132 Santa Rosa Ave, Oxnard CA 93035',
@@ -344,7 +344,7 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Listed 10/25/26 · MLS V1-39440. Pending as of 11/20/26 at $1,450,000 (in contract 10/26). Tracked as a reference comp until it closes.'
+        notes: 'Listed 10/25/26 · MLS V1-39440. Pending as of 11/20/26 at $1,450,000 (in contract 10/26). Not in the 12/15 Strand or Sold & Off exports; confirm status. Tracked as a reference comp until it closes.'
       },
       {
         address: '133 Eagle Rock Ave, Oxnard CA 93035',
@@ -357,7 +357,7 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Listed 9/30/26 · MLS V1-39000. Pending as of 11/5/26 at $625,000 (in contract 10/23). Small 1927 cottage on a full lot. Tracked as a reference comp until it closes.'
+        notes: 'Listed 9/30/26 · MLS V1-39000. Pending as of 11/5/26 at $625,000 (in contract 10/23). Small 1927 cottage on a full lot. Still Pending 12/15/26. Tracked as a reference comp until it closes.'
       },
       {
         address: '2301 Chico Court, Oxnard CA 93035',
@@ -435,7 +435,7 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'Active at $1,188,000 as of 11/3/26 (was $1,299,000). Listed 5/1/26. MLS 00-26828665; still active 12/8/26.'
+        notes: 'Active at $1,188,000 as of 11/3/26 (was $1,299,000; original list $1,399,000). Listed 5/1/26. MLS 00-26828665; still active 12/15/26 (227 days on market).'
       },
       {
         address: '141 Glendale Ave, Oxnard CA 93035',
@@ -743,14 +743,14 @@ window.NH_PIPELINE = [
         address: '1159 S C St, Oxnard CA 93033',
         price: '$1,250,000',
         specs: '4-Unit (Duplex + 2 SFR) · R3 · 0.49 ac lot · Fixer',
-        ppsf: '—',
-        status: 'watch',
+        ppsf: '$531',
+        status: 'closed',
         category: 'yield',
         airdna: '',
         rabbu: '',
         yield: '5.6% cap',
         str: '',
-        notes: 'Half-acre R3 lot with a duplex and two single-family homes. Doesn\'t clear DSCR at 25% down; the thesis is land and redevelopment value (possible SB 423 candidate), not cash flow.'
+        notes: 'Half-acre R3 lot with a duplex and two single-family homes. Doesn\'t clear DSCR at 25% down; the thesis is land and redevelopment value (possible SB 423 candidate), not cash flow. Closed comp: sold 8/31/26 at $1,250,000 per RPR. Same block: 1127 S C St (0.49 ac) closed $1,050,000 4/3/26; 1239 S C St (0.49 ac SFR) closed $880,000 11/30/26.'
       },
       {
         address: '117 S Hayes Ave, Oxnard CA 93030',
@@ -767,16 +767,16 @@ window.NH_PIPELINE = [
       },
       {
         address: '5340 S J St, Oxnard CA 93033',
-        price: '$959,000',
-        specs: 'Duplex',
-        ppsf: '—',
-        status: 'passed',
+        price: '$899,000',
+        specs: 'Duplex · 2bd/1ba + 2bd/1.5ba · 1,763 sqft · 6,098 sqft corner lot · Built 1961',
+        ppsf: '$510',
+        status: 'closed',
         category: 'yield',
         airdna: '',
         rabbu: '',
         yield: '6.2% cap',
         str: '',
-        notes: 'Pulled from the active pipeline as of 7/31/26.'
+        notes: 'Pulled from the active pipeline as of 7/31/26 (Prop 13 tax basis error had inflated the cap rate). Closed comp: sold 12/1/26 at $899,000, at its final list price (originally $949,000). MLS BB-26203011. Actual rents $2,750 + $2,800/mo; GRM about 13.5x.'
       },
       {
         address: '511 N 5th St, Port Hueneme CA 93041',
@@ -828,6 +828,32 @@ window.NH_PIPELINE = [
         rabbu: '',
         yield: '—',
         str: '',
-        notes: 'New listing 12/7/26 · MLS 226005528. Next door to 2916 Lakeshore Ct. Not yet underwritten.'
+        notes: 'New listing 12/7/26 · MLS 226005528. Next door to 2916 Lakeshore Ct. Upper unit 3bd/2ba with large view deck; lower unit 2bd/3ba; remodeled, separate laundry, finished 2-car garage. Across from Kiddie Beach. Not yet underwritten; only duplex in the farm.'
+      },
+      {
+        address: '426 S H St, Oxnard CA 93030',
+        price: '$875,000',
+        specs: 'Duplex · two 2bd/1ba (854 + 771 sqft) · 7,000 sqft lot · Built 1926 · 3 garage spaces',
+        ppsf: '$538',
+        status: 'watch',
+        category: 'yield',
+        airdna: '',
+        rabbu: '',
+        yield: '5.3% cap at comp rents · 0.87x DSCR (6.3% / 1.03x on seller pro forma)',
+        str: '',
+        notes: 'MLS V1-39792 / V1-39793 (listed as both income and residential). Listed 11/13/26 at $899,000; $875,000 as of 12/15/26. Both units vacant; listing pro forma $3,300 + $3,100/mo (verify rent comps). Separately metered; across from Campus Park (under construction); rent control marked Yes. Quick screen 12/15/26 at 25% down / 7.25%: about 1.03x DSCR on pro forma; reaches 1.25x near $740,000. Rechecked 12/15/26 against 2026 closed duplexes: 2bd units at 637 N M St and 5340 S J St rented $2,750-$2,800, so about $5,600/mo total is the realistic figure. At $5,600: 5.3% cap, 0.87x DSCR, about -$590/mo; 1.0x near $775,000, 1.25x near $645,000. Price itself is in line with 2026 NW Oxnard duplex closings ($810,000-$906,750, GRM about 12-13.5x). Best fit: owner-occupant house hack, or investor setting rents from day one.'
+      },
+      {
+        address: '411 Cuesta Del Mar Dr, Oxnard CA 93033',
+        price: '$1,495,000',
+        specs: 'Fourplex · 3bd/2ba + two 2bd/2ba + 2bd/1ba · 4,276 sqft · 7,492 sqft lot · Built 1964',
+        ppsf: '$350',
+        status: 'passed',
+        category: 'yield',
+        airdna: '',
+        rabbu: '',
+        yield: '3.3% cap on actual rents · 0.53x DSCR',
+        str: '',
+        notes: 'MLS V1-40018. Listed 12/2/26 at $1,500,000; $1,495,000. Near Port Hueneme beach and harbor. Long-term tenants stay after close; actual rents $7,375/mo vs. $10,500/mo pro forma; rent control marked Yes, so the pro forma jump is not realistic. Quick screen 12/15/26 at 25% down / 7.25%: 0.53x DSCR on actuals (0.91x even on pro forma); reaches 1.25x near $755,000 on actual rents. Passed. Price itself is supported: near-twin 341 Cuesta Del Mar Dr (4,210 sqft, 7,405 sqft lot, 1964) closed $1,500,000 10/16/26 per RPR. Other 2026 93033 multifamily closings: 4511 Terrace Ave $1,300,000, 4811 Petit Dr $1,150,000, 4720 Cloyne St $1,050,000.'
       }
     ];
